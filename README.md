@@ -1,129 +1,210 @@
-# Hi there, I'm Sameer Parmar! 👋
+# Hi, I'm Sameer Parmar 👋
 
-## Backend Developer | Full-Stack Engineer | Open to Remote Opportunities
+### Product & Technology Professional | Backend Development | Data & Automation
 
-I'm a passionate **Backend Developer** with 6+ months of professional experience  in **FastAPI**, **Spring Boot**, and **cloud technologies**. B.Tech in Computer Science while working remotely with global teams.
+I enjoy working at the intersection of **business, technology and product development** — understanding problems, defining solutions and delivering meaningful outcomes.
 
-🎯 **Currently:** Backend Developer at Bi Hub Solutions (Remote)  
-📍 **Location:** Gurugram, India  
-🌐 **Open to:** Remote opportunities worldwide  
+My experience spans enterprise data product management, data quality, process automation, backend engineering and full-stack application development.
+
+- 💼 **Currently:** Enterprise Data Product Management Apprentice at American Express
+- 📍 **Location:** Gurugram, Haryana, India
+- 🎯 **Interests:** Product Management, Technical Product Management, Data & Technology
+- 💻 **Background:** Computer Science & Engineering
+- 🤝 **Interested in:** Product-focused technology opportunities and meaningful collaborations
 
 ---
 
 ## 🚀 Professional Experience
 
-### 💼 Current Role
-**Backend Developer** @ Bi Hub Solutions *(Apr 2025 - Present)*
-- Developed 15+ scalable REST APIs using FastAPI and PostgreSQL
-- Optimized application performance by 35% through database query optimization
-- Collaborated with cross-functional teams (Frontend, DevOps, QA)
+### 💼 American Express
+**Enterprise Data Product Management Apprentice** | January 2026 – Present
 
-### 🔧 Previous Roles
-**Full Stack Developer** @ Cincooni Systems *(Dec 2024 - Apr 2025)*
-- Built scalable web applications using Django, MySQL, JavaScript
-- Implemented Docker containerization, reducing deployment time by 40%
-- Created CI/CD pipelines using GitHub Actions
+Working on enterprise data initiatives involving product execution, data quality, migration validation, automation and operational improvements.
+
+- Led quality validation for **12,000+ data rules**, helping prevent 23 critical gaps before migration go-live.
+- Built a Python-based rule comparison utility covering 500+ tables, reducing comparison time to under 30 seconds and saving approximately **150 hours**.
+- Developed a Command Center dashboard prototype tracking **1,567 tables** across five migration stages.
+- Contributed to engineering initiatives that helped reduce operational escalations by **40%**.
+- Collaborated with SRE and Engineering teams on incident investigation and resolution, contributing to a **40% reduction in MTTR**.
+- Coordinated cross-team migration execution, helping reduce pre-cutover blockers by **60%**.
+
+**Focus areas:** Product Execution · Data Quality · KPI Definition · Python Automation · SQL · Incident RCA · Stakeholder Coordination · Jira
+
+### 🔧 BI Hub Solutions
+**Backend Java Developer** | April 2025 – September 2025
+
+- Engineered Chromium integration for a Java-based automated testing platform.
+- Enabled 40+ test scenarios across five browsers: Chrome, Firefox, Safari, Edge and IE11.
+- Helped reduce manual QA cycles from two days to approximately two hours.
+- Developed backend APIs for browser compatibility matrix testing.
+- Supported multi-environment automation workflows handling 20,000+ test runs with 94% uptime.
+
+**Focus areas:** Java · Backend APIs · Browser Automation · Chromium · Test Automation
+
+### 🌱 Cincooni Systems
+**Full Stack Developer Intern** | December 2024 – April 2025
+
+- Designed PostgreSQL schemas and developed 12+ REST APIs for an EdTech platform.
+- Supported 50,000+ student records and 200+ daily transactions.
+- Integrated Stripe payment gateway, reducing payment processing time by 60%.
+- Integrated CodeChef API to enable live coding assessments.
+- Contributed to platform functionality supporting 300+ concurrent users.
+
+**Focus areas:** Python · React · PostgreSQL · REST APIs · Stripe · API Integration
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Toolkit
 
-### Backend Development
+### Backend & Programming
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-### Frontend & Full-Stack
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### Frontend & Application Development
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ### Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-
-### DevOps & Tools
+### DevOps & Engineering Tools
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+### Product & Collaboration
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+**Additional capabilities:** Requirements Gathering · Product Documentation · KPI Definition · Data Quality · Excel/VBA · API Design · Agile Delivery · Incident RCA
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Contentra — Multi-Platform Content Scheduling Application
+
+A full-stack application designed to simplify content planning and scheduling across platforms.
+
+- Developed a Spring Boot backend with 12 REST API endpoints.
+- Built a React frontend and PostgreSQL data models.
+- Designed API contracts using OpenAPI/Swagger.
+- Implemented Docker deployment and GitHub Actions CI/CD.
+- Designed to support 500+ scheduled posts per day.
+
+**Tech Stack:** Java · Spring Boot · React · PostgreSQL · Docker · GitHub Actions
+
+🔗 [View Contentra Repository](https://github.com/sameerparmar/contentra)
+
+### 2. Rantit — Anonymous Location-Based Feedback Platform
+
+A location-based feedback application designed to let users share and discover feedback associated with places.
+
+- Developed a FastAPI backend with 8+ endpoints.
+- Implemented location filtering and real-time notification workflows.
+- Integrated Firebase authentication and push notifications.
+- Built a Flutter mobile application for iOS and Android.
+- Reached 500+ beta users in the first month.
+
+**Tech Stack:** Python · FastAPI · Flutter · Firebase · REST APIs
+
+🔗 [View Rantit Repository](https://github.com/sameerparmar/rantit)
+
+### 3. ReaderClub — EdTech Platform
+
+Contributed to an education platform supporting university courses and online examinations.
+
+- Worked on examination interfaces and question-paper integration.
+- Contributed to examination scheduling and student workflows.
+- Implemented student authentication and single-session functionality.
+
+**Tech Stack:** Python · React · PostgreSQL
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sameer-parmar&show_icons=true&theme=radical&count_private=true&hide_border=true" alt="Sameer's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sameer-parmar&theme=radical&hide_border=true" alt="GitHub Streak" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sameerparmar&show_icons=true&theme=radical&hide_border=true" alt="Sameer's GitHub statistics" />
+
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=sameerparmar&theme=radical&hide_border=true" alt="Sameer's GitHub contribution streak" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameerparmar&layout=compact&theme=radical&hide_border=true" alt="Most used programming languages" />
+
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameer-parmar&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
+---
+
+## 🏆 Certifications
+
+- **Google Cloud Certified Associate Cloud Architect** — January 2025
+- **IBM AI/ML Foundations Badge** — June 2024
+- **Generative AI Foundations** — Google Cloud, January 2025
 
 ---
 
-## 🚀 Featured Projects
+## 🎓 Education
 
-### 🔐 Subscription API Management System
-**Tech Stack:** Java, Spring Boot, MySQL, JWT Authentication  
-Comprehensive backend API for managing user subscriptions with secure authentication and automated billing integration.
-- [View Repository](https://github.com/sameer-parmar/RegisterLogin)
+**Bachelor of Technology — Computer Science & Engineering**  
+SGT University, Gurugram | 2022 – 2025  
+CGPA: 7.99
 
-### 🧠 Mental Health Fitness Tracker & AI Chatbot
-**Tech Stack:** Vue.js, Python, Machine Learning, REST APIs  
-AI-powered chatbot with data analysis and ML model training for mental health support.
-- Built Vue.js frontend with responsive design
-- Implemented ML models for accurate response generation
-
-### 📱 Mobile Virtual AI Sleep Monitor
-**Tech Stack:** .NET MAUI, C#, SQLite  
-Cross-platform mobile application for health tracking and sleep monitoring with AI-powered insights.
-- [View Repository](https://github.com/sameer-parmar/VirtualAiSleepMonitor)
-
-### 🎮 Game Development Projects
-**Tech Stack:** Unity, C#, Lua, LÖVE2D  
-- **Point Collector Game** - Unity-based game with obstacle avoidance mechanics
-- **Classic Snake Game** - Python implementation with modern graphics
-- **Pong Game** - Lua/LÖVE2D retro-style game
+**Diploma — Computer Engineering**  
+Government Polytechnic, Hamirpur | 2018 – 2022  
+Percentage: 67%
 
 ---
 
-## 🎯 Current Focus
+## 🎯 What I'm Interested In
 
-- 🔭 Working on **scalable microservices architecture** with FastAPI
-- 🌱 Learning **AWS Lambda** and **serverless computing**
-- 🤝 Open to **remote collaboration** on backend projects
-- 💡 Exploring **AI/ML integration** in web applications
-
----
-
-## 🏆 Achievements & Certifications
-
-- **AI Internship** - IBM SkillsBuild
-- **Data Science Certification** - Yhills
-- **Java Basics** - HackerRank
-- **Team Leader** - Hackathon Event (Apr 2024)
-- **IoT Project Lead** - Car Parking Automation (Apr 2023)
-
----
-
-## 📈 Professional Highlights
-- ⚡ **35% performance improvement** through code optimization
-- 🐳 **40% deployment time reduction** via Docker containerization
-- 🌍 **Remote work experience** with international teams
+- Building products that solve meaningful business and user problems.
+- Exploring product management and technical product strategy.
+- Improving processes through data, automation and technology.
+- Designing scalable backend systems and API-driven applications.
+- Learning more about product analytics, data platforms and emerging technologies.
 
 ---
 
 ## 🤝 Let's Connect!
 
+I'm always happy to connect with people working across product, engineering, data and technology.
+
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sameerparmarr/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sameer-parmar)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sameerparmar.sp@gmail.com)
+<a href="https://www.linkedin.com/in/sameerparmarr/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://github.com/sameerparmar">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="mailto:sameerparmar.ap@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://sameerparmar.dev">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
+</a>
 
 </div>
 
+---
 
-*"Building scalable solutions, one API at a time. Always excited to collaborate on innovative projects!"*
+<div align="center">
+
+### Understanding problems. Defining solutions. Delivering products.
+
+*Building with curiosity, thinking with purpose, and continuously learning.*
+
+</div>
